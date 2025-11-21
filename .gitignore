@@ -1,0 +1,30 @@
+# --- Data directories (do NOT upload) ---
+data/histoseg_raw/
+data/histoseg/
+data/histoseg_p1024/images/
+data/histoseg_p1024/masks/
+data/histoseg_p1024/labels_id/
+data/histoseg_p1024/labels_yolo/
+
+# YOLO training / prediction outputs
+runs/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Big arrays / cache
+*.npy
+*.npz
+*.pkl
+
+# Image / mask heavy files (just in case)
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

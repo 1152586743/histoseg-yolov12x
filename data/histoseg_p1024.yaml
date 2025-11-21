@@ -1,0 +1,21 @@
+# Histo-Seg patches (1024x1024) for YOLOv12x-seg
+
+path: /data/yhu10/Tissue/Hist-seg/yolo12x/data/histoseg_p1024
+
+train: images/train
+val: images/val
+test: images/test
+
+# background(0) 不在 names 里，names 对应 YOLO class 0..10
+names:
+  0: keratin
+  1: epidermis
+  2: papillary_dermis
+  3: reticular_dermis
+  4: hypodermis
+  5: glands
+  6: follicles
+  7: inflammation
+  8: basal_cell_carcinoma
+  9: squamous_cell_carcinoma
+  10: intraepidermal_carcinoma
